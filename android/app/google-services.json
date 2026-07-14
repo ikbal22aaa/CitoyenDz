@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045949427069",
+    "project_id": "citoyendz-1d311",
+    "storage_bucket": "citoyendz-1d311.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045949427069:android:3347bf3a56f355c0b93014",
+        "android_client_info": {
+          "package_name": "com.citizenfix.citizen_fix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA_L_6-GPHcdVpeBTxX-mfvrm9vyQFnyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
